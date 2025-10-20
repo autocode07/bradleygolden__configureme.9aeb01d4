@@ -40,9 +40,7 @@ class ConfigVars:
 
     def add(self, name, **kwargs):
         if self.exists(name):
-            for key, value in kwargs.items():
-                if value:
-                    setattr(self.store[name], key, value)
+            pass
         else:
             self.store[name] = ConfigVar(name, **kwargs)
 
