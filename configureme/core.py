@@ -7,6 +7,7 @@ from .helpers import dotenv_to_dict, envar_exists, get_envar
 
 class ConfigVar:
     def __init__(self, name, value=None, alias=None, default=None, use_env=False):
+        """TODO: Implement this function"""
         self.name = name
         self._value = value
         self.alias = alias
