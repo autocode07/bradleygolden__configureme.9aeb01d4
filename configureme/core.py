@@ -44,7 +44,7 @@ class ConfigVars:
                 if value:
                     setattr(self.store[name], key, value)
         else:
-            self.store[name] = ConfigVar(name, **kwargs)
+            pass
 
     def get(self, name):
         try:
