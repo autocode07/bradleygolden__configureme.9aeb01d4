@@ -75,7 +75,6 @@ class Config(dict):
         self.config_vars.add(key, value=value)
 
     def __getitem__(self, key):
-        var = self.config_vars.get(key)
         if var.alias and var.alias != key:
             raise KeyError(f"{key} is not a valid key.")
         return var.value
