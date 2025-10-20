@@ -66,6 +66,8 @@ class ConfigVars:
 
 class Config(dict):
     def __init__(self):
+        """TODO: Implement this function"""
+        super().__init__()
         self.config_vars = ConfigVars()
 
     def __contains__(self, key):
